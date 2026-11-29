@@ -7,6 +7,14 @@
 
 ---
 
+## Indexer / Pi memory (do not load the tree)
+
+Cold-start is navigation, not ingestion. Keep `.cursorignore` excluding data
+payloads and bulky evidence dumps so Pi/Cursor do not OOM indexing the instance.
+Agents open artefacts by path via `nav` / `project_api` / `STATE`/`HANDOFF`.
+
+---
+
 ## Auto-research — assignment, review, report
 
 Owner assignments live in `auto_tasks/<task_folder>/` as markdown **directly in that folder** (`skills/auto-tasks.md`). Revise that markdown when the design changes or the task is redone.

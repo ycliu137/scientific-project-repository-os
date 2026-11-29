@@ -1,0 +1,29 @@
+# Indexer hygiene for Scientific Project Repository OS instances.
+# Cold-start = SKILL → MAP → nav/project_api — not full-tree ingestion into IDE memory.
+# Instance packs should extend this (especially pipeline: exclude dat/ and auto_docs/**/results).
+
+dat/
+**/dat/
+results/
+.agent_here/
+workspace/scratch/
+meeting_record/
+**/auto_docs/results/
+**/auto_docs/logs/
+**/auto_docs_v*/results/
+**/auto_docs_v*/logs/
+**/*.npy
+**/*.npz
+**/*.pkl
+**/*.h5
+**/*.h5ad
+**/*.parquet
+**/*.pdf
+index/*.db
+index/nav_files.json
+index/nav_aliases.json
+**/__pycache__/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
